@@ -8,3 +8,10 @@ p {
     color:  #1C1D1F;
     inline-size: 1.5em;
 }
+
+div {
+    Display: flex;
+    Justify-content: space-around;
+    margin: 2px solid #BE6841;
+    Padding: 20px
+}
